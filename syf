@@ -7,16 +7,3 @@
 ||datahub.enhanced.tools^$important
 ||pl.media.enhanced.live^$important
 ||hbbtv.prod-wbd.serversideai.com^$important
-
-! === Smart TV (LG / HbbTV) & IoT
-||lgtvonline.lge.com^
-||lgthinq.com^
-||ueiwsp.com^
-||lgeapi.com^
-||lgtviot.com^$important
-||meethue.com^
-||discovery.meethue.com^$important
-||idu.hbbtv.emitel.pl^
-||hbbpolo.teleaudio.pl^$important
-
-
